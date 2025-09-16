@@ -36,7 +36,7 @@ npm run start
 
 - Open browser and navigate to http://localhost:8080 and use the application.
 
-- Proxy settings are already baked into rspack.config.ts to bypass CORS issue, no explicit settings are needed.
+- Proxy settings are already baked into rspack.config.ts to bypass CORS issue, no explicit settings or enviornment variables are needed.
 
 To build for production:
 ```powershell
