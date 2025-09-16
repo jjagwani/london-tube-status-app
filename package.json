@@ -1,5 +1,5 @@
 {
-  "name": "tfl-tube-status",
+  "name": "london-tube-status-app",
   "version": "0.0.1",
   "scripts": {
     "prepare": "husky",
